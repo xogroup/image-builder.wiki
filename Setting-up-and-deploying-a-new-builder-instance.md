@@ -1,5 +1,3 @@
-# Setting up and deploying a new builder instance
-
 This is to be done when updating or installing new languages/technologies/frameworks. 
 
 _**You MUST be an admin within Circle Ci to do this.**_
