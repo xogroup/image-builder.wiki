@@ -38,7 +38,7 @@ _**You MUST be an admin within Circle Ci to do this.**_
 
 ## Deploying a new builder
   
-  *** You must be root to run these commands so after ssh'ing in run ***
+  _**You must be root to run these commands so after ssh'ing in run**_
   ```bash
     sudo -i
   ```
