@@ -8,7 +8,7 @@ This image builder is geared towards placing new languages/frameworks/technologi
 
 ## How do I update our Circle CI builder images?
 
-Updated images **must** be deployed with **new** builder instances. In order to setup and deploy a new builder instance, [click here](link)
+Updated images **must** be deployed with **new** builder instances. In order to setup and deploy a new builder instance, [click here](https://github.com/xogroup/image-builder/wiki/Setting-up-and-deploying-a-new-builder-instance)
 
 
 
