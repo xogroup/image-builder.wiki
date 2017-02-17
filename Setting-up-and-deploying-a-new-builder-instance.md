@@ -30,8 +30,7 @@ _**You MUST be an admin within Circle Ci to do this.**_
   #Check versions of what you changed here
 ```
 
-* Upload the image to S3
-```https://console.aws.amazon.com/s3/buckets/circleci-images```
+* Upload the image to S3 bucket ```circleci-images```
 
 ## Launching new EC2 for builder (To be automated in the future)
 * Find current builder
