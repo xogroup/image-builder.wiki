@@ -2,7 +2,7 @@ This is to be done when updating or installing new languages/technologies/framew
 
 _**You MUST be an admin within Circle Ci to do this.**_
 
-* Current Version: 1.1.1
+* Current Version: 1.1.2
 * Image URL: https://s3.amazonaws.com/circleci-images/xo-circle-ci_1.1.1.tar.gz
 
 ## Building a new image
@@ -29,6 +29,9 @@ _**You MUST be an admin within Circle Ci to do this.**_
   docker run -it IMAGE_ID_HERE bash
   #Check versions of what you changed here
 ```
+
+* Upload the image to S3
+```https://console.aws.amazon.com/s3/buckets/circleci-images```
 
 ## Launching new EC2 for builder (To be automated in the future)
 * Find current builder
