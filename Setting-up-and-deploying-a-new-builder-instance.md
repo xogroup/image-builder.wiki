@@ -3,7 +3,7 @@ This is to be done when updating or installing new languages/technologies/framew
 _**You MUST be an admin within Circle Ci to do this.**_
 
 * Current Version: 1.1.2
-* Image URL: https://s3.amazonaws.com/circleci-images/xo-circle-ci_1.1.1.tar.gz
+* Image URL: https://s3.amazonaws.com/circleci-images/xo-circle-ci_1.1.2.tar.gz
 
 ## Building a new image
 * Check out master from https://github.com/xogroup/image-builder
@@ -16,12 +16,12 @@ _**You MUST be an admin within Circle Ci to do this.**_
 * Make changes to [Dockerfile](https://github.com/xogroup/image-builder/blob/master/Dockerfile) as needed (or included [circleci-provision-scripts](https://github.com/xogroup/image-builder/tree/master/circleci-provision-scripts))
 * Rebuild
 ```bash
-  export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.1
+  export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.2
   docker build --build-arg IMAGE_TAG=ubuntu-14.04-enterprise-$IMAGE_VERSION -t xo-circle-ci:$IMAGE_VERSION .
 ```
 * Tar the docker image
 ```bash
-  export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.1
+  export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.2
   ./docker-export xo-circle-ci:$IMAGE_VERSION > xo-circle-ci_$IMAGE_VERSION.tar.gz
 ```
 * Verify any changes are persistent in the image
@@ -48,14 +48,14 @@ _**You MUST be an admin within Circle Ci to do this.**_
   
 ```bash
   export CIRCLE_PASSPHRASE=PASSWORD_STATE_HAS_THIS
-  export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.1
+  export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.2
   curl https://s3.amazonaws.com/circleci-enterprise/init-builder-0.2.sh -o init-builder.sh
   sudo SERVICES_PRIVATE_IP=172.23.40.191 CIRCLE_SECRET_PASSPHRASE=$CIRCLE_PASSPHRASE CIRCLE_CONTAINER_IMAGE_URI="s3://circleci-images/xo-circle-ci_$IMAGE_VERSION.tar.gz" bash ./init-builder.sh
 ```
 
 ## Verifying the new builder is online
 
-After the commands to start up the builder with circle have been run, it should be about 5-10 minutes for the builder instance to come online. To verify when it is online, visit the [fleet state](http://54.88.75.227/admin/fleet-state) screen. You should see your instance id listed here and *active*.
+After the commands to start up the builder with circle have been run, it should be about 5-10 minutes for the builder instance to come online. To verify when it is online, visit the fleet state screen. You should see your instance id listed here and *active*.
 
 ## Kill old builders
 
