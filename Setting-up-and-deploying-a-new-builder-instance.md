@@ -49,8 +49,9 @@ _**You MUST be an admin within Circle Ci to do this.**_
 ```bash
   export CIRCLE_PASSPHRASE=PASSWORD_STATE_HAS_THIS
   export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.2
+  export SERVICES_PRIVATE_IP=PRIVATE_IP_OF_MASTER_SERVICE_BOX
   curl https://s3.amazonaws.com/circleci-enterprise/init-builder-0.2.sh -o init-builder.sh
-  sudo SERVICES_PRIVATE_IP=172.23.40.191 CIRCLE_SECRET_PASSPHRASE=$CIRCLE_PASSPHRASE CIRCLE_CONTAINER_IMAGE_URI="s3://circleci-images/xo-circle-ci_$IMAGE_VERSION.tar.gz" bash ./init-builder.sh
+  sudo SERVICES_PRIVATE_IP=$SERVICES_PRIVATE_IP CIRCLE_SECRET_PASSPHRASE=$CIRCLE_PASSPHRASE CIRCLE_CONTAINER_IMAGE_URI="s3://circleci-images/xo-circle-ci_$IMAGE_VERSION.tar.gz" bash ./init-builder.sh
 ```
 
 ## Verifying the new builder is online
