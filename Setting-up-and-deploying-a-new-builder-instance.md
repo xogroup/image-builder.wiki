@@ -47,7 +47,7 @@ _**You MUST be an admin within Circle Ci to do this.**_
   then run these commands:
   
 ```bash
-  export CIRCLE_PASSPHRASE=PASSWORD_STATE_HAS_THIS
+  export CIRCLE_PASSPHRASE=PASSWORD_STATE_HAS_THIS #make sure you are using the really long key not the same password that you use to login to the Circle CI master service admin
   export IMAGE_VERSION=VERSION_LISTED_ABOVE #eg: 1.1.2
   export SERVICES_PRIVATE_IP=PRIVATE_IP_OF_MASTER_SERVICE_BOX
   curl https://s3.amazonaws.com/circleci-enterprise/init-builder-0.2.sh -o init-builder.sh
